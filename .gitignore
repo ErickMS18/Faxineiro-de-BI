@@ -1,0 +1,21 @@
+# --- Dados reais da empresa: NUNCA versionar ---
+relatorios/
+BIs_Limpos/
+# config/ inteira: exceções cadastradas pelos analistas (nomes reais de
+# tabelas e colunas) e faxineiro.json (pasta dos clones, com o usuário do
+# Windows no caminho). A ferramenta recria tudo sozinha quando precisa.
+config/
+
+# --- Documentação interna (nomes reais de BIs, áreas, pessoas) ---
+CLAUDE.md
+docs/
+Manual do Faxineiro.docx
+
+# --- Ambiente e artefatos gerados ---
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
